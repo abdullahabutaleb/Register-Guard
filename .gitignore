@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+frontend/vite.rg08.launch.*.local.config.ts
+*.db
+.DS_Store
+artifacts/acceptance/**/*.png
+artifacts/acceptance/navigation-current/
+artifacts/acceptance/navigation-mobile/measurements.json
+frontend/public/demo/
